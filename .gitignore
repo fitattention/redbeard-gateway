@@ -1,0 +1,27 @@
+# Public repo: track ONLY the files whitelisted below. Everything else in this folder is excluded so nothing can
+# leak -- the real plans.json (true token limits), the key database, the deploy/ scripts (server IP + domain),
+# the virtualenv, and the local PowerShell helpers.
+/*
+!/app.py
+!/images.py
+!/test_images.py
+!/test_reader.py
+!/reader.py
+!/passages.py
+!/structured_output.py
+!/test_structured_output.py
+!/test_cache_meter.py
+!/meter.py
+!/store.py
+!/checkout.py
+!/stats.py
+!/test_gateway.py
+!/voice.py
+!/test_voice.py
+!/paybox.py
+!/test_paybox.py
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/plans.example.json
+!/.gitignore
